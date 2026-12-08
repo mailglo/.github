@@ -12,7 +12,7 @@ Manage your own domains or your clients' email settings. Use the dashboard, conn
 
 ## Use it from your own tools
 
-- [`mailglo/cli`](https://github.com/mailglo/cli): the open-source command-line tool. Install it with `go install github.com/mailglo/cli/cmd/mailglo@latest`. Guide: https://mailglo.com/docs/cli/
+- [`mailglo/cli`](https://github.com/mailglo/cli): the open-source command-line tool. Install it with `brew install mailglo/tap/mailglo`. Guide: https://mailglo.com/docs/cli/
 - HTTP API, for scripts, with your permissions: https://mailglo.com/docs/api/
 - MCP server at `https://mailglo.com/mcp`, so AI assistants can read your domains and prepare changes: https://mailglo.com/docs/mcp/
 
